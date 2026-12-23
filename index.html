@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Passive In.loop | Financial Workspace</title>
+
+    <meta name="description" content="Passive In.loop - Your personal financial workspace.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Application Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+
+    <!-- Application JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <a href="#overview" class="brand" data-page="overview">
+                Passive <span>In.l<span class="brand-loop">∞</span>p</span>
+            </a>
+
+            <div class="workspace">
+                <div class="workspace-icon">
+                    <i data-lucide="layers"></i>
+                </div>
+
+                <div>
+                    <strong>My Workspace</strong>
+                    <small>Personal finances</small>
+                </div>
+            </div>
+
+            <nav class="navigation" aria-label="Main navigation">
+
+                <p class="nav-heading">WORKSPACE</p>
+
+                <button class="nav-item active" data-page="overview">
+                    <i data-lucide="layout-dashboard"></i>
+                    Overview
+                </button>
+
+                <button class="nav-item" data-page="income">
+                    <i data-lucide="wallet"></i>
+                    Income Sources
+                </button>
+
+                <button class="nav-item" data-page="investments">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                    Investments
+                </button>
+
+                <button class="nav-item" data-page="expenses">
+                    <i data-lucide="receipt"></i>
+                    Expenses
+                </button>
+
+                <button class="nav-item" data-page="calendar">
+                    <i data-lucide="calendar-days"></i>
+                    Cash Flow Calendar
+                </button>
+
+                <p class="nav-heading">PLANNING</p>
+
+                <button class="nav-item" data-page="goals">
+                    <i data-lucide="target"></i>
+                    Goals & Milestones
+                </button>
+
+                <button class="nav-item" data-page="reports">
+                    <i data-lucide="chart-column"></i>
+                    Reports
+                </button>
+
+                <p class="nav-heading">LOOP PRO</p>
+
+                <button class="nav-item" data-page="affordability">
+                    <i data-lucide="calculator"></i>
+                    Affordability Planner
+                    <i class="premium-lock" data-lucide="lock-keyhole"></i>
+                </button>
+
+                <button class="nav-item" data-page="assistant">
+                    <i data-lucide="sparkles"></i>
+                    AI Financial Assistant
+                    <i class="premium-lock" data-lucide="lock-keyhole"></i>
+                </button>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="upgrade-card">
+                    <span class="premium-label">
+                        <i data-lucide="sparkles"></i>
+                        LOOP PRO
+                    </span>
+
+                    <h3>Go beyond tracking.</h3>
+
+                    <p>Unlock intelligent planning and personalised financial insights.</p>
+
+                    <button class="btn btn-primary full-width" data-action="upgrade">
+                        Explore Pro
+                        <i data-lucide="arrow-up-right"></i>
+                    </button>
+                </div>
+
+                <button class="nav-item" data-page="settings">
+                    <i data-lucide="settings"></i>
+                    Settings
+                </button>
+
+                <div class="profile">
+                    <div class="avatar">AS</div>
+                    <div>
+                        <strong>Shiv Sharma</strong>
+                        <small>Free plan</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- MAIN WORKSPACE -->
+        <main class="main-workspace">
+
+            <header class="topbar">
+
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <i data-lucide="chevron-right"></i>
+                    <strong id="page-name">Overview</strong>
+                </div>
+
+                <div class="topbar-actions">
+
+                    <span class="demo-label">
+                        <span class="status-dot"></span>
+                        Demo mode
+                    </span>
+
+                    <button class="icon-button"
+                        data-action="notifications"
+                        aria-label="Notifications">
+                        <i data-lucide="bell"></i>
+                    </button>
+
+                    <button class="avatar avatar-small"
+                        data-page="settings"
+                        aria-label="Account settings">
+                        AS
+                    </button>
+
+                </div>
+
+            </header>
+
+            <div class="page-content" id="page-content">
+                <!-- Content is generated by JavaScript -->
+            </div>
+
+            <footer class="footer">
+                <span>© 2026 Passive In.loop</span>
+                <span>Proof of concept · Simulated financial data</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <!-- REUSABLE MODAL -->
+    <dialog id="app-modal" class="modal" aria-labelledby="modal-title">
+
+        <div class="modal-header">
+            <h2 id="modal-title">Add Record</h2>
+
+            <button class="icon-button"
+                data-action="close-modal"
+                aria-label="Close window">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+
+        <div id="modal-body"></div>
+
+    </dialog>
+
+    <!-- TOAST NOTIFICATIONS -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <noscript>
+        Please enable JavaScript to use Passive In.loop.
+    </noscript>
+
+</body>
+</html>
